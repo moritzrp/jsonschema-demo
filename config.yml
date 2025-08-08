@@ -9,3 +9,8 @@ hosts:
     memory: 16
     storage: 250
     os: windows
+  - hostname: Host-02
+    cpu: 6
+    memory: 32
+    storage: 100
+    os: linux
