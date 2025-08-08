@@ -8,6 +8,9 @@
     "hosts": {
       "type": "array",
       "minItems": 1,
+      "itemsUniqueProperties": [
+        "hostname"
+      ],
       "items": {
         "type": "object",
         "properties": {
