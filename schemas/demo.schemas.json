@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "demo.schema.json",
+  "title": "Demo Configuration Schema",
+  "description": "Configurtion of hosts for demonstration purposes",
+  "type": "object",
+  "properties": {
+    "hosts": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "properties": {
+          "hostname": {
+            "type": "string",
+            "format": "hostname"
+          },
+          "cpu": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "memory": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "storage": {
+            "type": "integer",
+            "minimum": 50
+          },
+          "os": {
+            "enum": [
+              "linux",
+              "windows",
+              "macos"
+            ]
+          }
+        },
+        "required": [
+          "hostname",
+          "cpu",
+          "memory",
+          "storage",
+          "os"
+        ]
+      }
+    }
+  },
+  "required": [
+    "hosts"
+  ]
+}

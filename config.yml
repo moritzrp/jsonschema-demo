@@ -1,0 +1,11 @@
+hosts:
+  - hostname: Host-01
+    cpu: 4
+    memory: 8
+    storage: 100
+    os: linux
+  - hostname: Host-02
+    cpu: 8
+    memory: 16
+    storage: 250
+    os: windows
